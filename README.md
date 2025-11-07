@@ -29,10 +29,10 @@ The script requires Zig on your PATH and the Windows 10 SDK installed under `C:\
 .\bin\audio_limit.exe --capture-index 2 --render-index 0 --threshold -12 --attack 4 --release 120
 ```
 
-### Without a Virtual Cable
-Route the game (or per-app output via Windows "App volume and device preferences") to an unused physical endpoint, such as HDMI. Run the limiter with that endpoint as `--capture-index` and your real headphones as `--render-index`. Avoid capturing and rendering on the same device unless the original stream is muted to prevent doubling.
+### Without a Virtual Cable (tested on Windows 11 with unused output device)
+Route the game (or per-app output via Windows "App volume and device preferences") to an unused physical endpoint, such as HDMI or secondary speakers. Run the limiter with that endpoint as `--capture-index` and your real headphones as `--render-index`. Avoid capturing and rendering on the same device unless the original stream is muted to prevent doubling.
 
-### With a Virtual Cable (recommended)
+### With a Virtual Cable
 Install a virtual audio driver (VB-Cable, VoiceMeeter VAIO, Virtual Audio Cable, etc.). Set the game or Windows default output to the virtual device. Start the limiter with `--capture-index <virtual>` and `--render-index <headset>`. The limiter then processes everything before it reaches your ears.
 
 ## Limiter Parameters
